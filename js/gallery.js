@@ -78,20 +78,20 @@ const galleryMarkup = images
   })
   .join("");
 
-  galleryContainer.innerHTML = galleryMarkup;
+galleryContainer.innerHTML = galleryMarkup;
 
-  galleryContainer.addEventListener("click", galleryItemClick);
+galleryContainer.addEventListener("click", galleryItemClick);
 
-  function galleryItemClick(event) {
-    event.preventDefault();
-    
-    const isImageEl = event.target.classList.contains("gallery-image");
-    if (!isImageEl) {
-      return;
-    }
-    const originalImageURL = event.target.dataset.source;
+function galleryItemClick(event) {
+  event.preventDefault();
 
-    const instance = basicLightbox.create(`
+  const isImageEl = event.target.classList.contains("gallery-image");
+  if (!isImageEl) {
+    return;
+  }
+  const originalImageURL = event.target.dataset.source;
+
+  const instance = basicLightbox.create(`
       <img 
       src="${originalImageURL}"
       width="1112"
@@ -99,5 +99,5 @@ const galleryMarkup = images
       />
     `);
 
-    instance.show();
-  }
+  instance.show();
+}
