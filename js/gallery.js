@@ -90,10 +90,12 @@ function galleryItemClick(event) {
     return;
   }
   const originalImageURL = event.target.dataset.source;
+  const imageDescription = event.target.alt;
 
   const instance = basicLightbox.create(`
       <img 
       src="${originalImageURL}"
+      alt="${imageDescription}"
       width="1112"
       height="640"
       />

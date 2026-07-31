@@ -38,7 +38,7 @@ body {
 }
 
 .gallery-link:hover .gallery-image,
-.gallery-item:focus .gallery-image {
+.gallery-link:focus .gallery-image {
   transform: scale(1.044);
 }
 
